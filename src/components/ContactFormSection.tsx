@@ -122,8 +122,8 @@ export const ContactFormSection: React.FC<ContactFormSectionProps> = ({
             {/* Direct Contact Cards */}
             <div className="space-y-3 pt-2">
               <a 
-                href="tel:+34637968999" 
-                aria-label="Llamar al teléfono de atención a propietarios de Castellón +34 637 96 89 99"
+                href="tel:+34607737632" 
+                aria-label="Llamar al teléfono de atención a propietarios de Castellón +34 607 73 76 32"
                 className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-500 hover:bg-blue-50/40 transition-all flex items-center gap-4 group cursor-pointer block"
               >
                 <div className="p-3 bg-blue-100 text-blue-700 rounded-xl group-hover:scale-110 transition-transform">
@@ -131,12 +131,12 @@ export const ContactFormSection: React.FC<ContactFormSectionProps> = ({
                 </div>
                 <div>
                   <span className="text-xs text-slate-500 font-medium block">Llámanos directamente</span>
-                  <span className="text-base font-bold text-slate-900">+34 637 96 89 99</span>
+                  <span className="text-base font-bold text-slate-900">+34 607 73 76 32</span>
                 </div>
               </a>
 
               <a 
-                href="https://wa.me/34637968999?text=Hola,%20quisiera%20información%20sobre%20la%20gestión%20y%20licencia%20turística%20de%20mi%20apartamento%20en%20Castellón"
+                href="https://wa.me/34607737632?text=Hola,%20quisiera%20información%20sobre%20la%20gestión%20y%20licencia%20turística%20de%20mi%20apartamento%20en%20Castellón"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Contactar por WhatsApp con un asesor de alquiler turístico en Castellón"
@@ -147,7 +147,7 @@ export const ContactFormSection: React.FC<ContactFormSectionProps> = ({
                 </div>
                 <div>
                   <span className="text-xs text-slate-500 font-medium block">WhatsApp Inmediato</span>
-                  <span className="text-base font-bold text-slate-900">Chatear con un Asesor (+34 637 96 89 99)</span>
+                  <span className="text-base font-bold text-slate-900">Chatear con un Asesor (+34 607 73 76 32)</span>
                 </div>
               </a>
 

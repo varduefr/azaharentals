@@ -719,7 +719,7 @@ export const FeaturedApartmentsSection: React.FC<FeaturedApartmentsSectionProps>
       ? `\n\n(Aviso de ocupación: las fechas del ${formatIcalDateEs(currentAvailability.conflictingEvent?.start || '') || '24/09/2026'} al ${formatIcalDateEs(currentAvailability.conflictingEvent?.end || '') || '30/09/2026'} figuran con reserva en el calendario oficial de este apartamento, desearía consultar alternativas o fechas cercanas).`
       : '';
     const msg = `Hola Azahar Rentals, deseo consultar la reserva del apartamento "${apt.name}" en ${apt.town} (VT: ${apt.licenseNumber}).\n\n- Fechas: del ${entradaFmt} al ${salidaFmt} (${nightsCount} noches)\n- Huéspedes: ${bookingDates.guests} personas\n- Tarifa calculada según calendario oficial: ${total} € (media ${ratePerNight} €/noche - ${currentStayRate.dominantSeason})${bookingNote}\n\n¿Tienen disponibilidad para estas fechas? Muchas gracias.`;
-    return `https://wa.me/34637968999?text=${encodeURIComponent(msg)}`;
+    return `https://wa.me/34607737632?text=${encodeURIComponent(msg)}`;
   };
 
   return (
@@ -983,7 +983,7 @@ export const FeaturedApartmentsSection: React.FC<FeaturedApartmentsSectionProps>
           </div>
 
           <a
-            href="https://wa.me/34637968999?text=Hola%20Azahar%20Rentals,%20busco%20alquiler%20vacacional%20en%20la%20Costa%20de%20Castell%C3%B3n"
+            href="https://wa.me/34607737632?text=Hola%20Azahar%20Rentals,%20busco%20alquiler%20vacacional%20en%20la%20Costa%20de%20Castell%C3%B3n"
             target="_blank"
             rel="noopener noreferrer"
             className="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold flex items-center gap-2 shadow-md transition-colors shrink-0"

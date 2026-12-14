@@ -174,11 +174,11 @@ export const Navbar: React.FC<NavbarProps> = ({
 
           <div className="flex items-center gap-4 text-xs">
             <a 
-              href="tel:+34637968999" 
+              href="tel:+34607737632" 
               className="flex items-center gap-1.5 text-slate-300 hover:text-white transition-colors"
             >
               <Phone className="w-3.5 h-3.5" style={{ color: currentTheme.colors.primary }} />
-              <span className="font-semibold">+34 637 96 89 99</span>
+              <span className="font-semibold">+34 607 73 76 32</span>
             </a>
 
             <div className="h-3 w-px bg-slate-700 hidden sm:block"></div>

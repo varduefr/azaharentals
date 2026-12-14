@@ -142,7 +142,7 @@ export const LaundryPage: React.FC<LaundryPageProps> = ({
               : "Azahar Rentals - Servicio de Lavandería Industrial en Castellón",
             "url": `https://www.azaharentals.com${pageSeoMeta.canonicalPath}`,
             "image": "https://www.azaharentals.com/images/industrial_laundry.jpg",
-            "telephone": "+34637968999",
+            "telephone": "+34607737632",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": municipalityProfile ? municipalityProfile.name : "Castellón de la Plana",
@@ -325,11 +325,11 @@ export const LaundryPage: React.FC<LaundryPageProps> = ({
                   </a>
 
                   <a
-                    href="tel:+34637968999"
+                    href="tel:+34607737632"
                     className="px-6 py-3.5 bg-white hover:bg-slate-50 text-slate-900 border border-slate-300 font-bold text-sm rounded-xl shadow-sm transition-all flex items-center justify-center gap-2 hover:border-slate-400 text-center"
                   >
                     <Phone className="w-4 h-4 text-blue-600" />
-                    <span>Llamar: +34 637 96 89 99</span>
+                    <span>Llamar: +34 607 73 76 32</span>
                   </a>
                 </div>
 
@@ -841,11 +841,11 @@ export const LaundryPage: React.FC<LaundryPageProps> = ({
                 </div>
                 <div className="shrink-0 flex items-center gap-3">
                   <a
-                    href="tel:+34637968999"
+                    href="tel:+34607737632"
                     className="px-5 py-3 rounded-xl bg-cyan-400 hover:bg-cyan-300 text-slate-950 font-bold text-xs transition-colors flex items-center gap-2 shadow-sm"
                   >
                     <Phone className="w-4 h-4" />
-                    <span>+34 637 96 89 99</span>
+                    <span>+34 607 73 76 32</span>
                   </a>
                 </div>
               </div>
@@ -903,7 +903,7 @@ export const LaundryPage: React.FC<LaundryPageProps> = ({
                       Enviar otra solicitud
                     </button>
                     <a
-                      href="https://wa.me/34637968999?text=Hola,%20acabo%20de%20solicitar%20presupuesto%20de%20lavander%C3%ADa%20industrial%20en%20la%20web"
+                      href="https://wa.me/34607737632?text=Hola,%20acabo%20de%20solicitar%20presupuesto%20de%20lavander%C3%ADa%20industrial%20en%20la%20web"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl transition-colors flex items-center justify-center gap-2"
@@ -1039,7 +1039,7 @@ export const LaundryPage: React.FC<LaundryPageProps> = ({
                         required
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
-                        placeholder="Ej. +34 637 96 89 99"
+                        placeholder="Ej. +34 607 73 76 32"
                         className="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
                       />
                     </div>

@@ -430,7 +430,7 @@ export const ApartmentsPage: React.FC<ApartmentsPageProps> = ({
       ? `\n\n(Aviso de ocupación: las fechas del ${formatIcalDateEs(currentAvailability.conflictingEvent?.start || '') || '24/09/2026'} al ${formatIcalDateEs(currentAvailability.conflictingEvent?.end || '') || '30/09/2026'} figuran con reserva en el calendario oficial de este apartamento, desearía consultar alternativas o fechas cercanas).`
       : '';
     const msg = `Hola Azahar Rentals, deseo consultar la reserva del apartamento "${apt.name}" en ${apt.town} (VT: ${apt.licenseNumber}).\n\n- Fechas: del ${entradaFmt} al ${salidaFmt} (${nightsCount} noches)\n- Huéspedes: ${bookingDates.guests} personas\n- Tarifa calculada según calendario oficial: ${total} € (media ${ratePerNight} €/noche - ${currentStayRate.dominantSeason})${bookingNote}\n\n¿Tienen disponibilidad para estas fechas? Muchas gracias.`;
-    return `https://wa.me/34637968999?text=${encodeURIComponent(msg)}`;
+    return `https://wa.me/34607737632?text=${encodeURIComponent(msg)}`;
   };
 
   // Submit booking confirmation
@@ -509,7 +509,7 @@ export const ApartmentsPage: React.FC<ApartmentsPageProps> = ({
               ? `Azahar Rentals - Apartamentos Turísticos en ${municipalityProfile.name}`
               : "Azahar Rentals - Alquiler Vacacional y Turístico en Castellón",
             "url": `https://www.azaharentals.com${pageSeoMeta.canonicalPath}`,
-            "telephone": "+34637968999",
+            "telephone": "+34607737632",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": municipalityProfile ? municipalityProfile.name : "Castellón de la Plana",
@@ -1451,7 +1451,7 @@ export const ApartmentsPage: React.FC<ApartmentsPageProps> = ({
                   </p>
                   <div className="flex flex-wrap justify-center gap-3 pt-2">
                     <a
-                      href={`https://wa.me/34637968999?text=${encodeURIComponent(`Hola Azahar Rentals, busco disponibilidad de apartamentos turísticos en ${municipalityProfile.name}.`)}`}
+                      href={`https://wa.me/34607737632?text=${encodeURIComponent(`Hola Azahar Rentals, busco disponibilidad de apartamentos turísticos en ${municipalityProfile.name}.`)}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold flex items-center gap-2 shadow-md transition-colors"
@@ -1750,7 +1750,7 @@ export const ApartmentsPage: React.FC<ApartmentsPageProps> = ({
                 </div>
 
                 <a
-                  href={`https://wa.me/34637968999?text=${encodeURIComponent(
+                  href={`https://wa.me/34607737632?text=${encodeURIComponent(
                     municipalityProfile
                       ? `Hola Azahar Rentals, busco alquiler vacacional o información en ${municipalityProfile.name}`
                       : 'Hola Azahar Rentals, busco alquiler vacacional en la Costa de Castellón'

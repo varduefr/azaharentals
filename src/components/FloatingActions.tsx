@@ -57,7 +57,7 @@ export const FloatingActions: React.FC<FloatingActionsProps> = ({
 
         {/* WhatsApp Button */}
         <a
-          href="https://wa.me/34637968999?text=Hola,%20quisiera%20información%20sobre%20la%20gestión%20integral%20y%20licencia%20turística%20de%20mi%20apartamento%20en%20Castellón"
+          href="https://wa.me/34607737632?text=Hola,%20quisiera%20información%20sobre%20la%20gestión%20integral%20y%20licencia%20turística%20de%20mi%20apartamento%20en%20Castellón"
           target="_blank"
           rel="noopener noreferrer"
           id="btn-floating-whatsapp"
